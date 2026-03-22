@@ -1,8 +1,6 @@
 package controller;
 
 import domain.Polaznik;
-import dto.PolaznikDTO;
-import jakarta.validation.Valid;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 import service.PolaznikService;
